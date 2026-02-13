@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Saint Valentin ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #ffd6e7; /* rose clair */
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Image du milieu */
+.center-image {
+    margin-top: 120px;
+}
+
+.center-image img {
+    width: 250px;
+}
+
+/* Section bas */
+.bottom-section {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.question {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+/* Boutons */
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    color: white;
+}
+
+.yes {
+    background: #28a745;
+}
+
+.no {
+    background: #dc3545;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- IMAGE ANIMÉE AU MILIEU (remplace le lien) -->
+<div class="center-image">
+    <img src="image1.avif" alt="animation">
+</div>
+
+<!-- QUESTION + BOUTONS -->
+<div class="bottom-section">
+    <div class="question">Veux tu êtres ma valentine ?</div>
+
+    <button class="yes" onclick="showYes()">Oui</button>
+    <button class="no" onclick="showNo()">Non</button>
+</div>
+
+<script>
+function showYes() {
+    document.body.innerHTML = `
+        <div style="background:#ffd6e7;height:100vh;display:flex;justify-content:center;align-items:center;">
+            <img src="image2.avif" style="width:300px;">
+        </div>
+    `;
+}
+
+function showNo() {
+    document.body.innerHTML = `
+        <div style="background:#ffd6e7;height:100vh;display:flex;justify-content:center;align-items:center;">
+            <img src="image3.avif" style="width:300px;">
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
